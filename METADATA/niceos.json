@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-list-someutils:perl-list-someutils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Exporter)",
+      "perl(ExtUtils::HasCompiler) >= 0.014",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Spec)",
+      "perl(List::Util)",
+      "perl(Module::Implementation) >= 0.04",
+      "perl(Scalar::Util)",
+      "perl(Storable)",
+      "perl(Test::Builder::Module)",
+      "perl(Test::LeakTrace)",
+      "perl(Test::More) >= 0.96",
+      "perl(Text::ParseWords)",
+      "perl(Tie::Array)",
+      "perl(base)",
+      "perl(lib)",
+      "perl(overload)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Test::LeakTrace)",
+      "perl-List-SomeUtils = 0.59-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-List-SomeUtils@0.59-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a5382f5af8b718e36b3da11b2418b628d2666a6f4f3e20b0eda5b2bc02a8d87f",
+  "metadata_format": 2,
+  "package_dir": "perl-List-SomeUtils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-List-SomeUtils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "List-SomeUtils-0.59.tar.gz",
+        "gost12": "8682d013672fd91514a8b3365110d3ff993fd455d8a80c13d39d4b3f05740990",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "List-SomeUtils-0.59.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/List-SomeUtils-0.59.tar.gz",
+        "sha256": "fab30372e4c67bf5a46062da38d1d0c8756279feada866eb439fa29571a2dc7b",
+        "size": 69166,
+        "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/List-SomeUtils-0.59.tar.gz",
+        "wanted": "List-SomeUtils-0.59.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.59-1",
+    "gost12": "710323d2bdc5c4f1abb7a1a9dbe3248ee765673040b86db84e64323df719a446",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-List-SomeUtils",
+    "preprocessed_sha256": "23d8022e632bf10c35b6fc13bea1327df8adefc332b5d0953e4fcd54f591d71d",
+    "release": "1",
+    "sha256": "e25a40b432deed4042cd48586b6437c14e2fd63d05b963670ce7f570531ea5aa",
+    "summary": "Provide the stuff missing in List::Util",
+    "url": "https://metacpan.org/release/List-SomeUtils",
+    "version": "0.59"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

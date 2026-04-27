@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/List-SomeUtils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-List-SomeUtils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-List-SomeUtils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.59-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e25a40b432deed4042cd48586b6437c14e2fd63d05b963670ce7f570531ea5aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a5382f5af8b718e36b3da11b2418b628d2666a6f4f3e20b0eda5b2bc02a8d87f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-List-SomeUtils@0.59-1",
+      "type": "library",
+      "version": "0.59-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fab30372e4c67bf5a46062da38d1d0c8756279feada866eb439fa29571a2dc7b"
+        }
+      ],
+      "name": "List-SomeUtils-0.59.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/List-SomeUtils-0.59.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "List-SomeUtils-0.59.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/List-SomeUtils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-List-SomeUtils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-List-SomeUtils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.59-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e25a40b432deed4042cd48586b6437c14e2fd63d05b963670ce7f570531ea5aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a5382f5af8b718e36b3da11b2418b628d2666a6f4f3e20b0eda5b2bc02a8d87f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-List-SomeUtils@0.59-1",
+      "type": "library",
+      "version": "0.59-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
